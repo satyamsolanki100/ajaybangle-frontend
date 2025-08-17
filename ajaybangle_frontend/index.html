@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AjayBangle — Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <form class="search" onsubmit="event.preventDefault();">
+        <input id="search-input" type="search" placeholder="Search products">
+        <button type="button" aria-label="Search">🔍</button>
+      </form>
+      <a class="logo" href="index.html">
+        <img src="assets/images/logo.jpg" alt="AjayBangle Logo">
+      </a>
+      <div class="icons">
+        <a class="icon-btn" href="#"><span>♡</span></a>
+        <a class="icon-btn" href="cart.html">🛒<span class="badge js-cart-badge">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Bangles</a></li>
+        <li><a href="shop.html">Bangle Boxes</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="policies.html">Policies</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="pagehead">
+    <div class="container">
+      <h1>Discover Elegant Bangles</h1>
+      <p class="breadcrumb">Home</p>
+    </div>
+  </section>
+
+  <!-- Products Grid -->
+  <main class="container">
+    <section class="products">
+      <div class="sort-row">
+        <div><strong>Featured</strong></div>
+        <div class="text-sm">Sort:
+          <select id="sort-select">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="az">A–Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="product-grid">
+        <!-- Example Product Cards -->
+        <div class="product-card">
+          <img src="assets/images/bangles1.jpg" alt="Temple Design Antique Bangle">
+          <h3>Temple Design Antique Bangle</h3>
+          <p class="price">₹499</p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="assets/images/bangles2.jpg" alt="Ethnic Meenakari Work Bangle">
+          <h3>Ethnic Meenakari Work Bangle</h3>
+          <p class="price">₹699</p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+
+        <!-- Add more product cards as needed -->
+         <div class="product-card">
+          <img src="assets/images/bangles3.jpg" alt="Ethnic Meenakari Work Bangle">
+          <h3>Peacock Design Bangles </h3>
+          <p class="price">₹999</p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="trust">
+        <div class="badge-card">Secure Payments</div>
+        <div class="badge-card">Free Shipping ₹999+</div>
+        <div class="badge-card">Customer Support</div>
+        <div class="badge-card">Easy Returns</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container inner">
+      <div>
+        <h5>AjayBangle</h5>
+        <p>Premium bangles & curated boxes. Free shipping over ₹999.</p>
+      </div>
+      <div>
+        <h5>Support</h5>
+        <p><a href="contact.html">Contact us</a><br>support@ajaybangle.com</p>
+      </div>
+      <div>
+        <h5>Policies</h5>
+        <p><a href="policies.html">Privacy & Returns</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
